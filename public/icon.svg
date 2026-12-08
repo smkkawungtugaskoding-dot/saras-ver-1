@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="sarasBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="55%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGold" x1="180" y1="120" x2="332" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#sarasBg)" />
+  <rect x="20" y="20" width="472" height="472" rx="92" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="4" />
+  <!-- Open Academic Book / Report Card Emblem -->
+  <path d="M126 178C126 164.745 136.745 154 150 154H236C247.046 154 256 162.954 256 174V362C242 350 222 344 198 344H150C136.745 344 126 333.255 126 320V178Z" fill="#ffffff" />
+  <path d="M386 178C386 164.745 375.255 154 362 154H276C264.954 154 256 162.954 256 174V362C270 350 290 344 314 344H362C375.255 344 386 333.255 386 320V178Z" fill="#dbeafe" />
+  <!-- Report lines inside left page -->
+  <rect x="152" y="192" width="76" height="14" rx="7" fill="#1e3a8a" />
+  <rect x="152" y="224" width="64" height="10" rx="5" fill="#60a5fa" />
+  <rect x="152" y="250" width="72" height="10" rx="5" fill="#93c5fd" />
+  <rect x="152" y="276" width="54" height="10" rx="5" fill="#93c5fd" />
+  <!-- Checkmark / Verified Report badge on right page -->
+  <circle cx="321" cy="242" r="38" fill="#1e3a8a" />
+  <path d="M303 242L315 254L340 228" stroke="#fde047" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Graduation Cap Crown -->
+  <path d="M256 84L344 120L256 156L168 120L256 84Z" fill="url(#accentGold)" />
+  <path d="M332 126V162" stroke="#fde047" stroke-width="8" stroke-linecap="round" />
+  <circle cx="332" cy="168" r="7" fill="#fde047" />
+  <!-- SARAS Monogram Footer Pill -->
+  <rect x="176" y="388" width="160" height="44" rx="22" fill="#ffffff" fill-opacity="0.14" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="2" />
+  <text x="256" y="417" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#ffffff">SARAS</text>
+</svg>

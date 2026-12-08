@@ -1,0 +1,6 @@
+{
+  "name": "ARGUS - Aplikasi Rapor Guru Sekolah",
+  "description": "Aplikasi Rapor Guru Sekolah terintegrasi dengan Login Admin, Guru Mata Pelajaran, Wali Kelas, Jurnal Pembelajaran, Penilaian Kurikulum Merdeka, Absensi, Cetak Rapor PDF/XLSX, serta integrasi Google Apps Script & Spreadsheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
